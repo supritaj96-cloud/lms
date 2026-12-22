@@ -424,7 +424,7 @@ https://lms-backend-one-phi.vercel.app/
 
 Watch the project demonstration on LinkedIn:
 
-[Click here to watch SkillBridge LMS Demo]https://lnkd.in/p/dTdn9P3q
+https://lnkd.in/p/dTdn9P3q
 
 
 
